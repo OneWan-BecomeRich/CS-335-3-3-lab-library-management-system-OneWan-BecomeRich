@@ -5,7 +5,9 @@ import java.util.List;
 /**
  * CS 335 - Lists Lab
  * The LibraryManager interface defines the operations for managing a collection of items in a library.
+ * @param <T> The type of items managed by the library.
  */
+
 public interface LibraryManager<T> {
 
     /**
